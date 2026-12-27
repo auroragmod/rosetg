@@ -11,7 +11,7 @@ import urllib.error
 import urllib.request
 
 # ───── вставь токен между кавычками ─────
-TOKEN = "ТОКЕН_ОТ_BOTFATHER"
+TOKEN = "9268097361:AAFo1q6n9HQm9IipgXH97IL4GEqUV2f1F8s"
 BOT = "iloveuvikusya_bot"
 APP = "rose"  # короткое имя, которое ты указал в /newapp
 # ──────────────────────────────────
